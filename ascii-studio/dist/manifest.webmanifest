@@ -1,0 +1,17 @@
+{
+  "name": "ASCII Studio",
+  "short_name": "ASCII Studio",
+  "description": "Turn photos, videos, and live camera into mesmerizing ASCII art portraits.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#0a0a0a",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
